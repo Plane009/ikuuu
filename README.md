@@ -1,6 +1,6 @@
 # iKuuu 官网：iKuuu VPN 最新地址与套餐
 
-iKuuu 官网入口：[点击进入 iKuuu VPN 官网](https://aff.kitdude.com/ikuuu)
+iKuuu 官网入口：[点击进入 iKuuu VPN 官网](https://aff.kitdude.com/ikuuu?utm_source=github.com%2FPlane009%2Fikuuu&utm_content=article_inline)
 
 iKuuu VPN 提供专业版机场套餐，包含每 30 天 300 GB 流量、5 个在线客户端、国际标准节点、国内中转节点和 IPLC 专线节点。套餐支持 1 天、1 个月、3 个月、6 个月和 12 个月多种周期，月付 ¥12，年付 ¥108。
 
@@ -66,7 +66,7 @@ iKuuu 付费套餐不能叠加购买。账户已有套餐时，在商店直接�
 
 ### iKuuu 官网地址是什么？
 
-iKuuu 官网入口为：[https://aff.kitdude.com/ikuuu](https://aff.kitdude.com/ikuuu)。
+iKuuu 官网入口为：[https://aff.kitdude.com/ikuuu](https://aff.kitdude.com/ikuuu?utm_source=github.com%2FPlane009%2Fikuuu&utm_content=article_inline)。
 
 ### iKuuu 一个月多少钱？
 
@@ -94,4 +94,4 @@ iKuuu 年付价格为 ¥108，平均每月 ¥9，每 30 天重置 300 GB 流量�
 
 ## 进入 iKuuu 官网
 
-[点击进入 iKuuu VPN 官网，查看专业版套餐](https://aff.kitdude.com/ikuuu)
+[点击进入 iKuuu VPN 官网，查看专业版套餐](https://aff.kitdude.com/ikuuu?utm_source=github.com%2FPlane009%2Fikuuu&utm_content=article_inline)
